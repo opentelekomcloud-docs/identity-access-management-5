@@ -8,6 +8,8 @@
       sphinx_pdf_files:
         - iam5-umn.pdf
         - iam5-api-ref.pdf
+        - iam5-sts-api-ref.pdf
+        - iam5-sts-umn.pdf
     check:
       jobs:
         - noop
